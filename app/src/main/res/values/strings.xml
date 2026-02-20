@@ -1,0 +1,16 @@
+
+<resources>
+<string name="app_name">MiPokedex_MungarroCarlos</string>
+<string name="Altura">Altura</string>
+<string name="altura">0.4m</string>
+<string name="Peso">Peso</string>
+<string name="Num_peso">6.0kg</string>
+<string name="Habilidad">Habilidad</string>
+<string name="Nombre_hab">Elect.Estatica</string>
+<string name="Tipo">Eléctrico</string>
+<string name="Pokemon">Pikachu</string>
+<string name="Numero_Pok">#025</string>
+<string name="Descripcion">Cuando se enfada, este Pokémon descarga la energía que almacena en el interior de las bolsas de las mejillas.</string>
+<string name="Arbok">Arbok N.°0024</string>
+<string name="Raichu">Raichu N.°0026</string>
+</resources>
